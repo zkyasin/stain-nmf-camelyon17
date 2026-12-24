@@ -1,0 +1,16 @@
+representation,condition,mean,sd over hospitals,hospitals better than raw,mean gain vs raw
+colour,macenko,0.822,0.063,3.0,0.112
+colour,nmf,0.765,0.124,3.0,0.056
+colour,nmf + std,0.764,0.097,4.0,0.055
+colour,raw,0.71,0.155,,
+colour,raw + std,0.788,0.068,4.0,0.078
+phikon,macenko,0.917,0.055,2.0,-0.009
+phikon,nmf,0.924,0.057,2.0,-0.003
+phikon,nmf + std,0.954,0.022,4.0,0.028
+phikon,raw,0.927,0.058,,
+phikon,raw + std,0.964,0.013,5.0,0.037
+resnet,macenko,0.858,0.065,1.0,-0.031
+resnet,nmf,0.863,0.046,1.0,-0.027
+resnet,nmf + std,0.878,0.029,1.0,-0.011
+resnet,raw,0.89,0.029,,
+resnet,raw + std,0.897,0.027,4.0,0.008

@@ -1,0 +1,10 @@
+representation,condition,AUC,accuracy
+colour,macenko,0.88,0.822
+colour,"macenko, training colours",0.878,0.805
+colour,raw,0.785,0.71
+phikon,macenko,0.983,0.917
+phikon,"macenko, training colours",0.981,0.907
+phikon,raw,0.991,0.927
+resnet,macenko,0.936,0.858
+resnet,"macenko, training colours",0.944,0.856
+resnet,raw,0.958,0.89

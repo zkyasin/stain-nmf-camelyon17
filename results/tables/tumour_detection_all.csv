@@ -1,0 +1,751 @@
+condition,representation,protocol,test set,classifier,AUC,accuracy
+raw,colour,random,fold 0,LDA,0.4960799036517188,0.43300301594140456
+raw,colour,random,fold 0,Logistic (ridge),0.5255122219578923,0.4433433864713486
+raw,colour,random,fold 0,RBF SVM,0.5564670810039253,0.5058164584230935
+raw,colour,random,fold 0,Random forest,0.5006471541572499,0.5234812580784145
+raw,colour,random,fold 0,Gradient boosting,0.457346556441061,0.5187419215855235
+raw,colour,random,fold 1,LDA,0.7597701302162922,0.6902030008826125
+raw,colour,random,fold 1,Logistic (ridge),0.7687279230661603,0.6919682259488085
+raw,colour,random,fold 1,RBF SVM,0.936882734987685,0.8852603706972639
+raw,colour,random,fold 1,Random forest,0.9407097292104555,0.8548102383053839
+raw,colour,random,fold 1,Gradient boosting,0.949438496466518,0.8909973521624007
+raw,colour,random,fold 2,LDA,0.8911594649926599,0.8125
+raw,colour,random,fold 2,Logistic (ridge),0.8968151081483238,0.8091517857142857
+raw,colour,random,fold 2,RBF SVM,0.9453285982389037,0.8701636904761905
+raw,colour,random,fold 2,Random forest,0.9454205238987334,0.8571428571428571
+raw,colour,random,fold 2,Gradient boosting,0.9469755073493458,0.8630952380952381
+raw,colour,random,fold 3,LDA,0.8042549085521483,0.7239747634069401
+raw,colour,random,fold 3,Logistic (ridge),0.8068613902065515,0.7389589905362776
+raw,colour,random,fold 3,RBF SVM,0.9074913781297079,0.8458201892744479
+raw,colour,random,fold 3,Random forest,0.90396450404014,0.820583596214511
+raw,colour,random,fold 3,Gradient boosting,0.9062124154932208,0.8134858044164038
+raw,colour,random,fold 4,LDA,0.864925447897013,0.7994518044769301
+raw,colour,random,fold 4,Logistic (ridge),0.9043053213337563,0.8373686614892645
+raw,colour,random,fold 4,RBF SVM,0.940410078308928,0.8716308816811329
+raw,colour,random,fold 4,Random forest,0.9439669566378921,0.8551850159890361
+raw,colour,random,fold 4,Gradient boosting,0.9538140121220217,0.8611238008222933
+raw,colour,unseen hospital,hospital 0,LDA,0.8884631944444444,0.7904166666666667
+raw,colour,unseen hospital,hospital 0,Logistic (ridge),0.8646701388888889,0.7945833333333333
+raw,colour,unseen hospital,hospital 0,RBF SVM,0.9142243055555556,0.8291666666666667
+raw,colour,unseen hospital,hospital 0,Random forest,0.8963704861111113,0.8358333333333333
+raw,colour,unseen hospital,hospital 0,Gradient boosting,0.92095625,0.8158333333333333
+raw,colour,unseen hospital,hospital 1,LDA,0.8173902777777777,0.6945833333333333
+raw,colour,unseen hospital,hospital 1,Logistic (ridge),0.8544097222222222,0.7095833333333333
+raw,colour,unseen hospital,hospital 1,RBF SVM,0.91218125,0.84125
+raw,colour,unseen hospital,hospital 1,Random forest,0.8979121527777776,0.81
+raw,colour,unseen hospital,hospital 1,Gradient boosting,0.9000291666666665,0.7979166666666667
+raw,colour,unseen hospital,hospital 2,LDA,0.6550819444444442,0.5375
+raw,colour,unseen hospital,hospital 2,Logistic (ridge),0.7831993055555556,0.7241666666666666
+raw,colour,unseen hospital,hospital 2,RBF SVM,0.6410347222222224,0.585
+raw,colour,unseen hospital,hospital 2,Random forest,0.7460760416666667,0.5520833333333334
+raw,colour,unseen hospital,hospital 2,Gradient boosting,0.727298611111111,0.5695833333333333
+raw,colour,unseen hospital,hospital 3,LDA,0.9251375,0.8320833333333333
+raw,colour,unseen hospital,hospital 3,Logistic (ridge),0.9320333333333334,0.8379166666666666
+raw,colour,unseen hospital,hospital 3,RBF SVM,0.9493736111111111,0.89625
+raw,colour,unseen hospital,hospital 3,Random forest,0.9391309027777778,0.88875
+raw,colour,unseen hospital,hospital 3,Gradient boosting,0.9470138888888888,0.8929166666666667
+raw,colour,unseen hospital,hospital 4,LDA,0.4824034722222222,0.5658333333333333
+raw,colour,unseen hospital,hospital 4,Logistic (ridge),0.49198055555555553,0.5595833333333333
+raw,colour,unseen hospital,hospital 4,RBF SVM,0.5292840277777777,0.47875
+raw,colour,unseen hospital,hospital 4,Random forest,0.5047236111111111,0.4554166666666667
+raw,colour,unseen hospital,hospital 4,Gradient boosting,0.5114163194444445,0.44958333333333333
+raw,resnet,random,fold 0,LDA,0.9605708040918283,0.8776389487289962
+raw,resnet,random,fold 0,Logistic (ridge),0.9563800999167361,0.8776389487289962
+raw,resnet,random,fold 0,RBF SVM,0.9637764660402046,0.8991813873330461
+raw,resnet,random,fold 0,Random forest,0.94936139526585,0.8612666953899182
+raw,resnet,random,fold 0,Gradient boosting,0.9563124479600333,0.8759155536406721
+raw,resnet,random,fold 1,LDA,0.9687790434546751,0.9280670785525155
+raw,resnet,random,fold 1,Logistic (ridge),0.9720268296057399,0.9364518976169461
+raw,resnet,random,fold 1,RBF SVM,0.9823290730404046,0.941306266548985
+raw,resnet,random,fold 1,Random forest,0.9750123697270375,0.9196822594880847
+raw,resnet,random,fold 1,Gradient boosting,0.9732172936991386,0.9187996469549867
+raw,resnet,random,fold 2,LDA,0.96208288039641,0.8950892857142857
+raw,resnet,random,fold 2,Logistic (ridge),0.9642885424632865,0.9006696428571429
+raw,resnet,random,fold 2,RBF SVM,0.9666946689208757,0.9047619047619048
+raw,resnet,random,fold 2,Random forest,0.9664302442066068,0.8954613095238095
+raw,resnet,random,fold 2,Gradient boosting,0.9729555816319243,0.9014136904761905
+raw,resnet,random,fold 3,LDA,0.9394694904070021,0.8418769716088328
+raw,resnet,random,fold 3,Logistic (ridge),0.9489815610254111,0.8623817034700315
+raw,resnet,random,fold 3,RBF SVM,0.963537892653046,0.8899842271293376
+raw,resnet,random,fold 3,Random forest,0.9488888058865275,0.8797318611987381
+raw,resnet,random,fold 3,Gradient boosting,0.9583386247338737,0.8868296529968455
+raw,resnet,random,fold 4,LDA,0.9691982100816483,0.9173138419369575
+raw,resnet,random,fold 4,Logistic (ridge),0.9673506870815314,0.9218821379625399
+raw,resnet,random,fold 4,RBF SVM,0.9742106493463125,0.914572864321608
+raw,resnet,random,fold 4,Random forest,0.9568344993404685,0.8994974874371859
+raw,resnet,random,fold 4,Gradient boosting,0.9652460302883572,0.9068067610781179
+raw,resnet,unseen hospital,hospital 0,LDA,0.9697708333333334,0.91125
+raw,resnet,unseen hospital,hospital 0,Logistic (ridge),0.9721923611111111,0.9116666666666666
+raw,resnet,unseen hospital,hospital 0,RBF SVM,0.9657611111111111,0.90625
+raw,resnet,unseen hospital,hospital 0,Random forest,0.9642677083333334,0.8983333333333333
+raw,resnet,unseen hospital,hospital 0,Gradient boosting,0.9663000000000002,0.9054166666666666
+raw,resnet,unseen hospital,hospital 1,LDA,0.9223444444444444,0.8133333333333334
+raw,resnet,unseen hospital,hospital 1,Logistic (ridge),0.9268548611111112,0.8383333333333334
+raw,resnet,unseen hospital,hospital 1,RBF SVM,0.9472722222222221,0.8679166666666667
+raw,resnet,unseen hospital,hospital 1,Random forest,0.9242131944444445,0.83875
+raw,resnet,unseen hospital,hospital 1,Gradient boosting,0.9398895833333333,0.8608333333333333
+raw,resnet,unseen hospital,hospital 2,LDA,0.9489916666666667,0.8904166666666666
+raw,resnet,unseen hospital,hospital 2,Logistic (ridge),0.9540743055555556,0.8954166666666666
+raw,resnet,unseen hospital,hospital 2,RBF SVM,0.968579861111111,0.9158333333333334
+raw,resnet,unseen hospital,hospital 2,Random forest,0.9690826388888889,0.9083333333333333
+raw,resnet,unseen hospital,hospital 2,Gradient boosting,0.9678013888888889,0.9191666666666667
+raw,resnet,unseen hospital,hospital 3,LDA,0.96963125,0.91
+raw,resnet,unseen hospital,hospital 3,Logistic (ridge),0.9641715277777777,0.9141666666666667
+raw,resnet,unseen hospital,hospital 3,RBF SVM,0.9777555555555556,0.9266666666666666
+raw,resnet,unseen hospital,hospital 3,Random forest,0.9723361111111111,0.91125
+raw,resnet,unseen hospital,hospital 3,Gradient boosting,0.9741805555555555,0.9145833333333333
+raw,resnet,unseen hospital,hospital 4,LDA,0.9719513888888889,0.91125
+raw,resnet,unseen hospital,hospital 4,Logistic (ridge),0.9679381944444444,0.89
+raw,resnet,unseen hospital,hospital 4,RBF SVM,0.9665930555555556,0.90375
+raw,resnet,unseen hospital,hospital 4,Random forest,0.9286197916666667,0.8383333333333334
+raw,resnet,unseen hospital,hospital 4,Gradient boosting,0.9373965277777778,0.8395833333333333
+raw,phikon,random,fold 0,LDA,0.9872963007017961,0.8651443343386471
+raw,phikon,random,fold 0,Logistic (ridge),0.9833858689187582,0.8470486859112452
+raw,phikon,random,fold 0,RBF SVM,0.9775990246223384,0.7837139164153382
+raw,phikon,random,fold 0,Random forest,0.9776161234685383,0.7320120637656182
+raw,phikon,random,fold 0,Gradient boosting,0.9412208576186513,0.6669538991813874
+raw,phikon,random,fold 1,LDA,0.999016675095538,0.9933804060017652
+raw,phikon,random,fold 1,Logistic (ridge),0.9987180820005425,0.9929390997352162
+raw,phikon,random,fold 1,RBF SVM,0.9983936942140944,0.9792586054721977
+raw,phikon,random,fold 1,Random forest,0.9950939278514664,0.9488084730803178
+raw,phikon,random,fold 1,Gradient boosting,0.9946839485888349,0.9165931156222419
+raw,phikon,random,fold 2,LDA,0.9954186687724658,0.9568452380952381
+raw,phikon,random,fold 2,Logistic (ridge),0.9952065752320154,0.9665178571428571
+raw,phikon,random,fold 2,RBF SVM,0.9944733850295188,0.9561011904761905
+raw,phikon,random,fold 2,Random forest,0.9906734219105364,0.953125
+raw,phikon,random,fold 2,Gradient boosting,0.992168598305356,0.9590773809523809
+raw,phikon,random,fold 3,LDA,0.9929892055428977,0.9589905362776026
+raw,phikon,random,fold 3,Logistic (ridge),0.9916489249119138,0.9534700315457413
+raw,phikon,random,fold 3,RBF SVM,0.9905408433869943,0.9522870662460567
+raw,phikon,random,fold 3,Random forest,0.9780478467112389,0.8769716088328076
+raw,phikon,random,fold 3,Gradient boosting,0.9860811265080491,0.9341482649842271
+raw,phikon,random,fold 4,LDA,0.9960670217561904,0.9808131566925536
+raw,phikon,random,fold 4,Logistic (ridge),0.9956387437177538,0.983097304705345
+raw,phikon,random,fold 4,RBF SVM,0.9950301380841863,0.9748743718592965
+raw,phikon,random,fold 4,Random forest,0.9967695480122222,0.9725902238465053
+raw,phikon,random,fold 4,Gradient boosting,0.996695663789217,0.9767016902695295
+raw,phikon,unseen hospital,hospital 0,LDA,0.9963930555555556,0.975
+raw,phikon,unseen hospital,hospital 0,Logistic (ridge),0.9963131944444444,0.9795833333333334
+raw,phikon,unseen hospital,hospital 0,RBF SVM,0.9945097222222222,0.9725
+raw,phikon,unseen hospital,hospital 0,Random forest,0.9891517361111112,0.9516666666666667
+raw,phikon,unseen hospital,hospital 0,Gradient boosting,0.9919034722222222,0.9645833333333333
+raw,phikon,unseen hospital,hospital 1,LDA,0.99154375,0.955
+raw,phikon,unseen hospital,hospital 1,Logistic (ridge),0.9919229166666665,0.9454166666666667
+raw,phikon,unseen hospital,hospital 1,RBF SVM,0.9915145833333334,0.9579166666666666
+raw,phikon,unseen hospital,hospital 1,Random forest,0.9815684027777777,0.81125
+raw,phikon,unseen hospital,hospital 1,Gradient boosting,0.9852451388888888,0.9025
+raw,phikon,unseen hospital,hospital 2,LDA,0.9931034722222222,0.9604166666666667
+raw,phikon,unseen hospital,hospital 2,Logistic (ridge),0.9938187499999999,0.9704166666666667
+raw,phikon,unseen hospital,hospital 2,RBF SVM,0.9934000000000001,0.9291666666666667
+raw,phikon,unseen hospital,hospital 2,Random forest,0.9905881944444445,0.9433333333333334
+raw,phikon,unseen hospital,hospital 2,Gradient boosting,0.9928263888888889,0.9420833333333334
+raw,phikon,unseen hospital,hospital 3,LDA,0.9968104166666667,0.9758333333333333
+raw,phikon,unseen hospital,hospital 3,Logistic (ridge),0.9964638888888888,0.9795833333333334
+raw,phikon,unseen hospital,hospital 3,RBF SVM,0.9952104166666665,0.9625
+raw,phikon,unseen hospital,hospital 3,Random forest,0.996646875,0.96375
+raw,phikon,unseen hospital,hospital 3,Gradient boosting,0.9938527777777778,0.97
+raw,phikon,unseen hospital,hospital 4,LDA,0.9942722222222222,0.8729166666666667
+raw,phikon,unseen hospital,hospital 4,Logistic (ridge),0.9936187499999999,0.8533333333333334
+raw,phikon,unseen hospital,hospital 4,RBF SVM,0.9941875,0.7325
+raw,phikon,unseen hospital,hospital 4,Random forest,0.94521875,0.8475
+raw,phikon,unseen hospital,hospital 4,Gradient boosting,0.9835944444444444,0.8545833333333334
+nmf,colour,random,fold 0,LDA,0.5611023551802069,0.4747953468332615
+nmf,colour,random,fold 0,Logistic (ridge),0.6223533959795408,0.48944420508401554
+nmf,colour,random,fold 0,RBF SVM,0.6790070774354704,0.5208961654459284
+nmf,colour,random,fold 0,Random forest,0.6993580498394195,0.5252046531667385
+nmf,colour,random,fold 0,Gradient boosting,0.7395648715356251,0.5346833261525205
+nmf,colour,random,fold 1,LDA,0.7709165635530391,0.7122683142100618
+nmf,colour,random,fold 1,Logistic (ridge),0.8465489438637166,0.7714033539276258
+nmf,colour,random,fold 1,RBF SVM,0.9215403651746652,0.853045013239188
+nmf,colour,random,fold 1,Random forest,0.9404599896977567,0.8786407766990292
+nmf,colour,random,fold 1,Gradient boosting,0.9324155634225022,0.8680494263018534
+nmf,colour,random,fold 2,LDA,0.9127160322227127,0.8210565476190477
+nmf,colour,random,fold 2,Logistic (ridge),0.9278893037849558,0.8426339285714286
+nmf,colour,random,fold 2,RBF SVM,0.942878170258505,0.8679315476190477
+nmf,colour,random,fold 2,Random forest,0.93652727007925,0.8545386904761905
+nmf,colour,random,fold 2,Gradient boosting,0.9445776874272832,0.8690476190476191
+nmf,colour,random,fold 3,LDA,0.9198520897919545,0.8296529968454258
+nmf,colour,random,fold 3,Logistic (ridge),0.8926331254124179,0.8107255520504731
+nmf,colour,random,fold 3,RBF SVM,0.9198041559282362,0.8134858044164038
+nmf,colour,random,fold 3,Random forest,0.9286846823292124,0.8537066246056783
+nmf,colour,random,fold 3,Gradient boosting,0.9298824064044623,0.8485804416403786
+nmf,colour,random,fold 4,LDA,0.8686380257467733,0.8232069438099588
+nmf,colour,random,fold 4,Logistic (ridge),0.8688417291412733,0.8273184102329831
+nmf,colour,random,fold 4,RBF SVM,0.9180118882636792,0.8515303791685701
+nmf,colour,random,fold 4,Random forest,0.9003034679668064,0.841936957514847
+nmf,colour,random,fold 4,Gradient boosting,0.9071638476565761,0.840109639104614
+nmf,colour,unseen hospital,hospital 0,LDA,0.9228722222222222,0.8608333333333333
+nmf,colour,unseen hospital,hospital 0,Logistic (ridge),0.9367444444444445,0.8791666666666667
+nmf,colour,unseen hospital,hospital 0,RBF SVM,0.9537291666666665,0.8966666666666666
+nmf,colour,unseen hospital,hospital 0,Random forest,0.9430704861111111,0.8766666666666667
+nmf,colour,unseen hospital,hospital 0,Gradient boosting,0.9535479166666666,0.8879166666666667
+nmf,colour,unseen hospital,hospital 1,LDA,0.8559951388888889,0.7220833333333333
+nmf,colour,unseen hospital,hospital 1,Logistic (ridge),0.8053881944444444,0.6904166666666667
+nmf,colour,unseen hospital,hospital 1,RBF SVM,0.6759645833333333,0.5775
+nmf,colour,unseen hospital,hospital 1,Random forest,0.6517663194444444,0.595
+nmf,colour,unseen hospital,hospital 1,Gradient boosting,0.6360600694444445,0.5991666666666666
+nmf,colour,unseen hospital,hospital 2,LDA,0.8929250000000001,0.7795833333333333
+nmf,colour,unseen hospital,hospital 2,Logistic (ridge),0.9107749999999999,0.8566666666666667
+nmf,colour,unseen hospital,hospital 2,RBF SVM,0.9250381944444445,0.8379166666666666
+nmf,colour,unseen hospital,hospital 2,Random forest,0.9264069444444444,0.855
+nmf,colour,unseen hospital,hospital 2,Gradient boosting,0.9244034722222222,0.8570833333333333
+nmf,colour,unseen hospital,hospital 3,LDA,0.9274888888888888,0.8125
+nmf,colour,unseen hospital,hospital 3,Logistic (ridge),0.9305749999999999,0.83625
+nmf,colour,unseen hospital,hospital 3,RBF SVM,0.9373902777777777,0.8729166666666667
+nmf,colour,unseen hospital,hospital 3,Random forest,0.9251243055555555,0.8591666666666666
+nmf,colour,unseen hospital,hospital 3,Gradient boosting,0.9360854166666666,0.8616666666666667
+nmf,colour,unseen hospital,hospital 4,LDA,0.594123611111111,0.5483333333333333
+nmf,colour,unseen hospital,hospital 4,Logistic (ridge),0.6063756944444445,0.52375
+nmf,colour,unseen hospital,hospital 4,RBF SVM,0.7803993055555556,0.68125
+nmf,colour,unseen hospital,hospital 4,Random forest,0.8141527777777778,0.6691666666666667
+nmf,colour,unseen hospital,hospital 4,Gradient boosting,0.8010493055555556,0.6995833333333333
+nmf,resnet,random,fold 0,LDA,0.9338787617461638,0.8401551055579491
+nmf,resnet,random,fold 0,Logistic (ridge),0.9218010289044845,0.8336923739767341
+nmf,resnet,random,fold 0,RBF SVM,0.9430392827405734,0.8539422662645412
+nmf,resnet,random,fold 0,Random forest,0.9446844891162126,0.8336923739767341
+nmf,resnet,random,fold 0,Gradient boosting,0.9323688592839301,0.8272296423955192
+nmf,resnet,random,fold 1,LDA,0.9634973849654469,0.910414827890556
+nmf,resnet,random,fold 1,Logistic (ridge),0.9668249001628192,0.9254192409532216
+nmf,resnet,random,fold 1,RBF SVM,0.9830513244010747,0.939541041482789
+nmf,resnet,random,fold 1,Random forest,0.9750041623252116,0.9174757281553398
+nmf,resnet,random,fold 1,Gradient boosting,0.9792313650941545,0.9302736098852604
+nmf,resnet,random,fold 2,LDA,0.9266815335193629,0.8489583333333334
+nmf,resnet,random,fold 2,Logistic (ridge),0.9332395433177523,0.8563988095238095
+nmf,resnet,random,fold 2,RBF SVM,0.9505318120928758,0.8824404761904762
+nmf,resnet,random,fold 2,Random forest,0.9351038067744781,0.8493303571428571
+nmf,resnet,random,fold 2,Gradient boosting,0.9479518021582594,0.8742559523809523
+nmf,resnet,random,fold 3,LDA,0.8940804790896301,0.8028391167192429
+nmf,resnet,random,fold 3,Logistic (ridge),0.9130467261793598,0.8201892744479495
+nmf,resnet,random,fold 3,RBF SVM,0.9247039928285959,0.848186119873817
+nmf,resnet,random,fold 3,Random forest,0.931986827525243,0.8406940063091483
+nmf,resnet,random,fold 3,Gradient boosting,0.9399805774474284,0.8576498422712934
+nmf,resnet,random,fold 4,LDA,0.9620251790753203,0.9077204202832344
+nmf,resnet,random,fold 4,Logistic (ridge),0.9612688049957423,0.9090909090909091
+nmf,resnet,random,fold 4,RBF SVM,0.9702325892037201,0.9077204202832344
+nmf,resnet,random,fold 4,Random forest,0.951574109632499,0.8926450433988122
+nmf,resnet,random,fold 4,Gradient boosting,0.9593611727972484,0.8999543170397442
+nmf,resnet,unseen hospital,hospital 0,LDA,0.9556416666666667,0.8766666666666667
+nmf,resnet,unseen hospital,hospital 0,Logistic (ridge),0.9588777777777778,0.8783333333333333
+nmf,resnet,unseen hospital,hospital 0,RBF SVM,0.954925,0.88875
+nmf,resnet,unseen hospital,hospital 0,Random forest,0.937965625,0.8666666666666667
+nmf,resnet,unseen hospital,hospital 0,Gradient boosting,0.9482354166666666,0.8775
+nmf,resnet,unseen hospital,hospital 1,LDA,0.8957979166666667,0.7595833333333334
+nmf,resnet,unseen hospital,hospital 1,Logistic (ridge),0.9039243055555556,0.7775
+nmf,resnet,unseen hospital,hospital 1,RBF SVM,0.9041097222222223,0.78625
+nmf,resnet,unseen hospital,hospital 1,Random forest,0.9073097222222222,0.7958333333333333
+nmf,resnet,unseen hospital,hospital 1,Gradient boosting,0.9029624999999999,0.7883333333333333
+nmf,resnet,unseen hospital,hospital 2,LDA,0.9254152777777778,0.8579166666666667
+nmf,resnet,unseen hospital,hospital 2,Logistic (ridge),0.9300326388888888,0.85875
+nmf,resnet,unseen hospital,hospital 2,RBF SVM,0.9494013888888888,0.8904166666666666
+nmf,resnet,unseen hospital,hospital 2,Random forest,0.9555506944444444,0.8875
+nmf,resnet,unseen hospital,hospital 2,Gradient boosting,0.9570180555555557,0.8908333333333334
+nmf,resnet,unseen hospital,hospital 3,LDA,0.9523041666666667,0.8658333333333333
+nmf,resnet,unseen hospital,hospital 3,Logistic (ridge),0.9529777777777778,0.8870833333333333
+nmf,resnet,unseen hospital,hospital 3,RBF SVM,0.9755375,0.91875
+nmf,resnet,unseen hospital,hospital 3,Random forest,0.9574013888888889,0.875
+nmf,resnet,unseen hospital,hospital 3,Gradient boosting,0.9640173611111111,0.8970833333333333
+nmf,resnet,unseen hospital,hospital 4,LDA,0.9617826388888889,0.8845833333333334
+nmf,resnet,unseen hospital,hospital 4,Logistic (ridge),0.9627722222222221,0.8854166666666666
+nmf,resnet,unseen hospital,hospital 4,RBF SVM,0.9578027777777778,0.8933333333333333
+nmf,resnet,unseen hospital,hospital 4,Random forest,0.960032986111111,0.8979166666666667
+nmf,resnet,unseen hospital,hospital 4,Gradient boosting,0.9558131944444445,0.8870833333333333
+nmf,phikon,random,fold 0,LDA,0.9671337873200904,0.7983627746660922
+nmf,phikon,random,fold 0,Logistic (ridge),0.9787461341739027,0.8323998276604911
+nmf,phikon,random,fold 0,RBF SVM,0.9769061496372071,0.8026712623869022
+nmf,phikon,random,fold 0,Random forest,0.9634277982633519,0.6617837139164153
+nmf,phikon,random,fold 0,Gradient boosting,0.9699253598191983,0.7345971563981043
+nmf,phikon,random,fold 1,LDA,0.9975471593400624,0.9823477493380406
+nmf,phikon,random,fold 1,Logistic (ridge),0.997229806469465,0.9801412180052956
+nmf,phikon,random,fold 1,RBF SVM,0.9984304321079813,0.9814651368049426
+nmf,phikon,random,fold 1,Random forest,0.9954980446842221,0.9691085613415711
+nmf,phikon,random,fold 1,Gradient boosting,0.9942602903231605,0.9739629302736099
+nmf,phikon,random,fold 2,LDA,0.9917377659960338,0.9430803571428571
+nmf,phikon,random,fold 2,Logistic (ridge),0.9931531996497964,0.9561011904761905
+nmf,phikon,random,fold 2,RBF SVM,0.9943620774534598,0.9594494047619048
+nmf,phikon,random,fold 2,Random forest,0.9881421436510104,0.9207589285714286
+nmf,phikon,random,fold 2,Gradient boosting,0.9917255830772613,0.9516369047619048
+nmf,phikon,random,fold 3,LDA,0.9843443020953946,0.9333596214511041
+nmf,phikon,random,fold 3,Logistic (ridge),0.9844420373759633,0.9400630914826499
+nmf,phikon,random,fold 3,RBF SVM,0.9886266014268106,0.9298107255520505
+nmf,phikon,random,fold 3,Random forest,0.96661064007271,0.8229495268138801
+nmf,phikon,random,fold 3,Gradient boosting,0.9723147698552024,0.8671135646687698
+nmf,phikon,random,fold 4,LDA,0.9929354994907414,0.9707629054362723
+nmf,phikon,random,fold 4,Logistic (ridge),0.9910712794910754,0.9712197350388305
+nmf,phikon,random,fold 4,RBF SVM,0.9944415688500776,0.9725902238465053
+nmf,phikon,random,fold 4,Random forest,0.987562405035815,0.9278209227957972
+nmf,phikon,random,fold 4,Gradient boosting,0.9868168840059441,0.9470077661032434
+nmf,phikon,unseen hospital,hospital 0,LDA,0.9968638888888889,0.9745833333333334
+nmf,phikon,unseen hospital,hospital 0,Logistic (ridge),0.9963826388888889,0.9754166666666667
+nmf,phikon,unseen hospital,hospital 0,RBF SVM,0.9958770833333334,0.97375
+nmf,phikon,unseen hospital,hospital 0,Random forest,0.990120138888889,0.9441666666666667
+nmf,phikon,unseen hospital,hospital 0,Gradient boosting,0.9915333333333333,0.9579166666666666
+nmf,phikon,unseen hospital,hospital 1,LDA,0.9763472222222223,0.90875
+nmf,phikon,unseen hospital,hospital 1,Logistic (ridge),0.9779277777777777,0.885
+nmf,phikon,unseen hospital,hospital 1,RBF SVM,0.9786347222222221,0.9016666666666666
+nmf,phikon,unseen hospital,hospital 1,Random forest,0.9533927083333334,0.6945833333333333
+nmf,phikon,unseen hospital,hospital 1,Gradient boosting,0.9747791666666666,0.80875
+nmf,phikon,unseen hospital,hospital 2,LDA,0.9948090277777778,0.9708333333333333
+nmf,phikon,unseen hospital,hospital 2,Logistic (ridge),0.9932069444444445,0.9645833333333333
+nmf,phikon,unseen hospital,hospital 2,RBF SVM,0.9914715277777778,0.9641666666666666
+nmf,phikon,unseen hospital,hospital 2,Random forest,0.9874611111111112,0.9545833333333333
+nmf,phikon,unseen hospital,hospital 2,Gradient boosting,0.9896534722222221,0.9633333333333334
+nmf,phikon,unseen hospital,hospital 3,LDA,0.9943402777777779,0.9566666666666667
+nmf,phikon,unseen hospital,hospital 3,Logistic (ridge),0.9952923611111112,0.9675
+nmf,phikon,unseen hospital,hospital 3,RBF SVM,0.9947791666666667,0.9625
+nmf,phikon,unseen hospital,hospital 3,Random forest,0.9951159722222221,0.95625
+nmf,phikon,unseen hospital,hospital 3,Gradient boosting,0.9956659722222221,0.9616666666666667
+nmf,phikon,unseen hospital,hospital 4,LDA,0.9885284722222222,0.9433333333333334
+nmf,phikon,unseen hospital,hospital 4,Logistic (ridge),0.9927743055555555,0.9529166666666666
+nmf,phikon,unseen hospital,hospital 4,RBF SVM,0.9936777777777779,0.9566666666666667
+nmf,phikon,unseen hospital,hospital 4,Random forest,0.9791138888888888,0.68125
+nmf,phikon,unseen hospital,hospital 4,Gradient boosting,0.9925659722222222,0.9233333333333333
+macenko,colour,random,fold 0,LDA,0.7079160223623171,0.5626884963377854
+macenko,colour,random,fold 0,Logistic (ridge),0.7437187760199834,0.5527789745799224
+macenko,colour,random,fold 0,RBF SVM,0.8931701260854049,0.7470917707884532
+macenko,colour,random,fold 0,Random forest,0.8281097597240394,0.5816458423093495
+macenko,colour,random,fold 0,Gradient boosting,0.8325617788747472,0.6415338216286084
+macenko,colour,random,fold 1,LDA,0.8620750031461707,0.7903795233892321
+macenko,colour,random,fold 1,Logistic (ridge),0.8811153937246987,0.8120035304501324
+macenko,colour,random,fold 1,RBF SVM,0.9510448022524238,0.8874669020300088
+macenko,colour,random,fold 1,Random forest,0.9563792226105319,0.9086496028243601
+macenko,colour,random,fold 1,Gradient boosting,0.9528996750650535,0.8923212709620476
+macenko,colour,random,fold 2,LDA,0.9198413783975807,0.8400297619047619
+macenko,colour,random,fold 2,Logistic (ridge),0.9310402495947794,0.8504464285714286
+macenko,colour,random,fold 2,RBF SVM,0.9240982009705356,0.8552827380952381
+macenko,colour,random,fold 2,Random forest,0.9149424606284061,0.8422619047619048
+macenko,colour,random,fold 2,Gradient boosting,0.9161698896947459,0.8489583333333334
+macenko,colour,random,fold 3,LDA,0.9001606095693423,0.8166403785488959
+macenko,colour,random,fold 3,Logistic (ridge),0.8806340965400465,0.7760252365930599
+macenko,colour,random,fold 3,RBF SVM,0.9124416389646286,0.8209779179810726
+macenko,colour,random,fold 3,Random forest,0.8928435363986104,0.8347791798107256
+macenko,colour,random,fold 3,Gradient boosting,0.9121770689376112,0.8359621451104101
+macenko,colour,random,fold 4,LDA,0.8930373511879917,0.838282320694381
+macenko,colour,random,fold 4,Logistic (ridge),0.9016847272545123,0.84376427592508
+macenko,colour,random,fold 4,RBF SVM,0.9193034011788082,0.8629511192325263
+macenko,colour,random,fold 4,Random forest,0.9131968910186841,0.8405664687071722
+macenko,colour,random,fold 4,Gradient boosting,0.9289258820190012,0.858839652809502
+macenko,colour,unseen hospital,hospital 0,LDA,0.9364166666666666,0.86875
+macenko,colour,unseen hospital,hospital 0,Logistic (ridge),0.9431437500000001,0.8845833333333334
+macenko,colour,unseen hospital,hospital 0,RBF SVM,0.9527013888888888,0.8941666666666667
+macenko,colour,unseen hospital,hospital 0,Random forest,0.9365190972222222,0.86875
+macenko,colour,unseen hospital,hospital 0,Gradient boosting,0.9420986111111112,0.8779166666666667
+macenko,colour,unseen hospital,hospital 1,LDA,0.8625180555555555,0.785
+macenko,colour,unseen hospital,hospital 1,Logistic (ridge),0.8294138888888889,0.7279166666666667
+macenko,colour,unseen hospital,hospital 1,RBF SVM,0.7530458333333334,0.7458333333333333
+macenko,colour,unseen hospital,hospital 1,Random forest,0.6993392361111112,0.72875
+macenko,colour,unseen hospital,hospital 1,Gradient boosting,0.7351222222222222,0.7345833333333334
+macenko,colour,unseen hospital,hospital 2,LDA,0.9065958333333333,0.82875
+macenko,colour,unseen hospital,hospital 2,Logistic (ridge),0.9053506944444445,0.8458333333333333
+macenko,colour,unseen hospital,hospital 2,RBF SVM,0.949813888888889,0.8908333333333334
+macenko,colour,unseen hospital,hospital 2,Random forest,0.9380263888888888,0.8783333333333333
+macenko,colour,unseen hospital,hospital 2,Gradient boosting,0.9434715277777779,0.8958333333333334
+macenko,colour,unseen hospital,hospital 3,LDA,0.9327944444444445,0.8429166666666666
+macenko,colour,unseen hospital,hospital 3,Logistic (ridge),0.9414604166666667,0.8525
+macenko,colour,unseen hospital,hospital 3,RBF SVM,0.9275444444444445,0.8625
+macenko,colour,unseen hospital,hospital 3,Random forest,0.9248288194444445,0.8570833333333333
+macenko,colour,unseen hospital,hospital 3,Gradient boosting,0.9285534722222222,0.8566666666666667
+macenko,colour,unseen hospital,hospital 4,LDA,0.6730034722222222,0.65375
+macenko,colour,unseen hospital,hospital 4,Logistic (ridge),0.7029965277777777,0.6754166666666667
+macenko,colour,unseen hospital,hospital 4,RBF SVM,0.9075638888888888,0.8229166666666666
+macenko,colour,unseen hospital,hospital 4,Random forest,0.902020138888889,0.8233333333333334
+macenko,colour,unseen hospital,hospital 4,Gradient boosting,0.9205944444444444,0.8383333333333334
+macenko,resnet,random,fold 0,LDA,0.949717497323659,0.8612666953899182
+macenko,resnet,random,fold 0,Logistic (ridge),0.9457817889853694,0.8672985781990521
+macenko,resnet,random,fold 0,RBF SVM,0.9505612882122041,0.8604049978457562
+macenko,resnet,random,fold 0,Random forest,0.9541490722017366,0.8746230073244291
+macenko,resnet,random,fold 0,Gradient boosting,0.9520317889853693,0.8677294269711331
+macenko,resnet,random,fold 1,LDA,0.9622654930342609,0.9179170344218888
+macenko,resnet,random,fold 1,Logistic (ridge),0.9642071298090489,0.9174757281553398
+macenko,resnet,random,fold 1,RBF SVM,0.9772459555096289,0.9342453662842012
+macenko,resnet,random,fold 1,Random forest,0.9719471005594323,0.9161518093556928
+macenko,resnet,random,fold 1,Gradient boosting,0.9750041623252117,0.9196822594880847
+macenko,resnet,random,fold 2,LDA,0.9251320877591016,0.8500744047619048
+macenko,resnet,random,fold 2,Logistic (ridge),0.9330520924993646,0.8642113095238095
+macenko,resnet,random,fold 2,RBF SVM,0.944375561729465,0.8776041666666666
+macenko,resnet,random,fold 2,Random forest,0.9378532700338408,0.8508184523809523
+macenko,resnet,random,fold 2,Gradient boosting,0.9416316361604535,0.8578869047619048
+macenko,resnet,random,fold 3,LDA,0.8653519092618185,0.7835173501577287
+macenko,resnet,random,fold 3,Logistic (ridge),0.8885108131326336,0.792192429022082
+macenko,resnet,random,fold 3,RBF SVM,0.9173346281701715,0.8221608832807571
+macenko,resnet,random,fold 3,Random forest,0.9221554053212814,0.8229495268138801
+macenko,resnet,random,fold 3,Gradient boosting,0.9324082720153389,0.8418769716088328
+macenko,resnet,random,fold 4,LDA,0.9434664640764057,0.8752855185015989
+macenko,resnet,random,fold 4,Logistic (ridge),0.9442036366065019,0.8716308816811329
+macenko,resnet,random,fold 4,RBF SVM,0.9517364879531148,0.8867062585655551
+macenko,resnet,random,fold 4,Random forest,0.9325704195955986,0.8679762448606669
+macenko,resnet,random,fold 4,Gradient boosting,0.9431533953348584,0.8748286888990406
+macenko,resnet,unseen hospital,hospital 0,LDA,0.9599694444444444,0.8966666666666666
+macenko,resnet,unseen hospital,hospital 0,Logistic (ridge),0.9602972222222221,0.8916666666666667
+macenko,resnet,unseen hospital,hospital 0,RBF SVM,0.9595826388888888,0.90625
+macenko,resnet,unseen hospital,hospital 0,Random forest,0.9541378472222222,0.8954166666666666
+macenko,resnet,unseen hospital,hospital 0,Gradient boosting,0.9561805555555556,0.8966666666666666
+macenko,resnet,unseen hospital,hospital 1,LDA,0.8577590277777778,0.7366666666666667
+macenko,resnet,unseen hospital,hospital 1,Logistic (ridge),0.8640749999999999,0.7333333333333333
+macenko,resnet,unseen hospital,hospital 1,RBF SVM,0.8763083333333334,0.7575
+macenko,resnet,unseen hospital,hospital 1,Random forest,0.8585979166666666,0.7445833333333334
+macenko,resnet,unseen hospital,hospital 1,Gradient boosting,0.8572881944444445,0.7408333333333333
+macenko,resnet,unseen hospital,hospital 2,LDA,0.9349958333333332,0.8654166666666666
+macenko,resnet,unseen hospital,hospital 2,Logistic (ridge),0.9405465277777778,0.8729166666666667
+macenko,resnet,unseen hospital,hospital 2,RBF SVM,0.9538583333333334,0.89125
+macenko,resnet,unseen hospital,hospital 2,Random forest,0.9594944444444445,0.89875
+macenko,resnet,unseen hospital,hospital 2,Gradient boosting,0.9624805555555557,0.9020833333333333
+macenko,resnet,unseen hospital,hospital 3,LDA,0.9441152777777778,0.8629166666666667
+macenko,resnet,unseen hospital,hospital 3,Logistic (ridge),0.9451555555555555,0.88375
+macenko,resnet,unseen hospital,hospital 3,RBF SVM,0.9641263888888888,0.89375
+macenko,resnet,unseen hospital,hospital 3,Random forest,0.9557718749999999,0.875
+macenko,resnet,unseen hospital,hospital 3,Gradient boosting,0.9519763888888889,0.8725
+macenko,resnet,unseen hospital,hospital 4,LDA,0.9524291666666667,0.8833333333333333
+macenko,resnet,unseen hospital,hospital 4,Logistic (ridge),0.9587326388888889,0.8833333333333333
+macenko,resnet,unseen hospital,hospital 4,RBF SVM,0.9467937500000001,0.8795833333333334
+macenko,resnet,unseen hospital,hospital 4,Random forest,0.9595791666666666,0.8966666666666666
+macenko,resnet,unseen hospital,hospital 4,Gradient boosting,0.9594249999999999,0.8991666666666667
+macenko,phikon,random,fold 0,LDA,0.9826045259902461,0.8539422662645412
+macenko,phikon,random,fold 0,Logistic (ridge),0.9836007196383966,0.8668677294269711
+macenko,phikon,random,fold 0,RBF SVM,0.973710152254074,0.8492029297716501
+macenko,phikon,random,fold 0,Random forest,0.9799817116688474,0.8259370960792761
+macenko,phikon,random,fold 0,Gradient boosting,0.9837256155584632,0.9168461869883671
+macenko,phikon,random,fold 1,LDA,0.9953084927849122,0.9788172992056487
+macenko,phikon,random,fold 1,Logistic (ridge),0.9952834797507764,0.9792586054721977
+macenko,phikon,random,fold 1,RBF SVM,0.9976745694826914,0.971756398940865
+macenko,phikon,random,fold 1,Random forest,0.9892729258136858,0.9655781112091791
+macenko,phikon,random,fold 1,Gradient boosting,0.9930080753017392,0.9673433362753752
+macenko,phikon,random,fold 2,LDA,0.9854978965083201,0.9352678571428571
+macenko,phikon,random,fold 2,Logistic (ridge),0.9855964673965713,0.9386160714285714
+macenko,phikon,random,fold 2,RBF SVM,0.981970941523651,0.9315476190476191
+macenko,phikon,random,fold 2,Random forest,0.9659171771955697,0.8831845238095238
+macenko,phikon,random,fold 2,Gradient boosting,0.9600588545730524,0.8779761904761905
+macenko,phikon,random,fold 3,LDA,0.9785063310051171,0.917192429022082
+macenko,phikon,random,fold 3,Logistic (ridge),0.9774119448698315,0.9274447949526814
+macenko,phikon,random,fold 3,RBF SVM,0.976909573077354,0.9258675078864353
+macenko,phikon,random,fold 3,Random forest,0.9683070008341736,0.8852523659305994
+macenko,phikon,random,fold 3,Gradient boosting,0.9730070095494217,0.9128548895899053
+macenko,phikon,random,fold 4,LDA,0.9902155582641798,0.9579716765646414
+macenko,phikon,random,fold 4,Logistic (ridge),0.9881501394199463,0.9579716765646414
+macenko,phikon,random,fold 4,RBF SVM,0.993140037735219,0.9634536317953404
+macenko,phikon,random,fold 4,Random forest,0.981171628458366,0.9150296939241663
+macenko,phikon,random,fold 4,Gradient boosting,0.9840109532317043,0.9374143444495203
+macenko,phikon,unseen hospital,hospital 0,LDA,0.9914131944444445,0.955
+macenko,phikon,unseen hospital,hospital 0,Logistic (ridge),0.9887972222222221,0.9545833333333333
+macenko,phikon,unseen hospital,hospital 0,RBF SVM,0.9927229166666667,0.9533333333333334
+macenko,phikon,unseen hospital,hospital 0,Random forest,0.9811434027777777,0.9229166666666667
+macenko,phikon,unseen hospital,hospital 0,Gradient boosting,0.9744256944444444,0.9295833333333333
+macenko,phikon,unseen hospital,hospital 1,LDA,0.9674430555555555,0.8995833333333333
+macenko,phikon,unseen hospital,hospital 1,Logistic (ridge),0.9772645833333334,0.8683333333333333
+macenko,phikon,unseen hospital,hospital 1,RBF SVM,0.9554854166666666,0.8325
+macenko,phikon,unseen hospital,hospital 1,Random forest,0.9440868055555556,0.7408333333333333
+macenko,phikon,unseen hospital,hospital 1,Gradient boosting,0.9541486111111112,0.7558333333333334
+macenko,phikon,unseen hospital,hospital 2,LDA,0.9945159722222222,0.9675
+macenko,phikon,unseen hospital,hospital 2,Logistic (ridge),0.9933840277777777,0.9658333333333333
+macenko,phikon,unseen hospital,hospital 2,RBF SVM,0.9928791666666668,0.9645833333333333
+macenko,phikon,unseen hospital,hospital 2,Random forest,0.9848017361111111,0.9170833333333334
+macenko,phikon,unseen hospital,hospital 2,Gradient boosting,0.9906534722222222,0.9554166666666667
+macenko,phikon,unseen hospital,hospital 3,LDA,0.9904027777777777,0.9466666666666667
+macenko,phikon,unseen hospital,hospital 3,Logistic (ridge),0.9922694444444443,0.9620833333333333
+macenko,phikon,unseen hospital,hospital 3,RBF SVM,0.9881187499999999,0.9416666666666667
+macenko,phikon,unseen hospital,hospital 3,Random forest,0.9799097222222222,0.91375
+macenko,phikon,unseen hospital,hospital 3,Gradient boosting,0.9804777777777778,0.9254166666666667
+macenko,phikon,unseen hospital,hospital 4,LDA,0.9934465277777779,0.9408333333333333
+macenko,phikon,unseen hospital,hospital 4,Logistic (ridge),0.9959791666666666,0.9529166666666666
+macenko,phikon,unseen hospital,hospital 4,RBF SVM,0.9957527777777777,0.9475
+macenko,phikon,unseen hospital,hospital 4,Random forest,0.9938774305555557,0.9041666666666667
+macenko,phikon,unseen hospital,hospital 4,Gradient boosting,0.9921805555555554,0.9191666666666667
+raw + std,colour,random,fold 0,LDA,0.7787483644581896,0.6807410598879793
+raw + std,colour,random,fold 0,Logistic (ridge),0.9096950457951708,0.8367083153813012
+raw + std,colour,random,fold 0,RBF SVM,0.9385021410729154,0.8608358466178372
+raw + std,colour,random,fold 0,Random forest,0.9301352295705959,0.8246445497630331
+raw + std,colour,random,fold 0,Gradient boosting,0.92825101106221,0.8418785006462731
+raw + std,colour,random,fold 1,LDA,0.9311672566876645,0.8406884377758164
+raw + std,colour,random,fold 1,Logistic (ridge),0.9398811724547088,0.8561341571050309
+raw + std,colour,random,fold 1,RBF SVM,0.9083725660168228,0.8230361871138571
+raw + std,colour,random,fold 1,Random forest,0.9116750681800595,0.8014121800529568
+raw + std,colour,random,fold 1,Gradient boosting,0.9222000839499959,0.8384819064430715
+raw + std,colour,random,fold 2,LDA,0.8977631607364464,0.8143601190476191
+raw + std,colour,random,fold 2,Logistic (ridge),0.9185139940204019,0.8426339285714286
+raw + std,colour,random,fold 2,RBF SVM,0.939075438294347,0.8541666666666666
+raw + std,colour,random,fold 2,Random forest,0.931033050597323,0.8296130952380952
+raw + std,colour,random,fold 2,Gradient boosting,0.9243186010465128,0.8255208333333334
+raw + std,colour,random,fold 3,LDA,0.9322638479064728,0.861198738170347
+raw + std,colour,random,fold 3,Logistic (ridge),0.9275501438015912,0.8580441640378549
+raw + std,colour,random,fold 3,RBF SVM,0.9148433122922346,0.8316246056782335
+raw + std,colour,random,fold 3,Random forest,0.9013536647617626,0.8225552050473186
+raw + std,colour,random,fold 3,Gradient boosting,0.8920199454674486,0.8201892744479495
+raw + std,colour,random,fold 4,LDA,0.9270666711191998,0.8410232983097304
+raw + std,colour,random,fold 4,Logistic (ridge),0.8978335643084938,0.8268615806304248
+raw + std,colour,random,fold 4,RBF SVM,0.9316307959459686,0.8538145271813613
+raw + std,colour,random,fold 4,Random forest,0.9392705080896964,0.8615806304248516
+raw + std,colour,random,fold 4,Gradient boosting,0.9407657243993254,0.8688899040657835
+raw + std,colour,unseen hospital,hospital 0,LDA,0.9147631944444444,0.83375
+raw + std,colour,unseen hospital,hospital 0,Logistic (ridge),0.8891534722222223,0.8116666666666666
+raw + std,colour,unseen hospital,hospital 0,RBF SVM,0.9366791666666667,0.8620833333333333
+raw + std,colour,unseen hospital,hospital 0,Random forest,0.9078722222222222,0.8258333333333333
+raw + std,colour,unseen hospital,hospital 0,Gradient boosting,0.8967381944444446,0.7983333333333333
+raw + std,colour,unseen hospital,hospital 1,LDA,0.91489375,0.8154166666666667
+raw + std,colour,unseen hospital,hospital 1,Logistic (ridge),0.8910368055555555,0.7983333333333333
+raw + std,colour,unseen hospital,hospital 1,RBF SVM,0.8259562500000001,0.7191666666666666
+raw + std,colour,unseen hospital,hospital 1,Random forest,0.8619420138888889,0.7679166666666667
+raw + std,colour,unseen hospital,hospital 1,Gradient boosting,0.8523940972222223,0.7391666666666666
+raw + std,colour,unseen hospital,hospital 2,LDA,0.7566569444444444,0.7079166666666666
+raw + std,colour,unseen hospital,hospital 2,Logistic (ridge),0.8086625,0.735
+raw + std,colour,unseen hospital,hospital 2,RBF SVM,0.8327784722222222,0.6979166666666666
+raw + std,colour,unseen hospital,hospital 2,Random forest,0.812325,0.6475
+raw + std,colour,unseen hospital,hospital 2,Gradient boosting,0.8107805555555556,0.6754166666666667
+raw + std,colour,unseen hospital,hospital 3,LDA,0.9199541666666667,0.8470833333333333
+raw + std,colour,unseen hospital,hospital 3,Logistic (ridge),0.9406993055555556,0.8745833333333334
+raw + std,colour,unseen hospital,hospital 3,RBF SVM,0.9599722222222221,0.8983333333333333
+raw + std,colour,unseen hospital,hospital 3,Random forest,0.9381767361111111,0.8758333333333334
+raw + std,colour,unseen hospital,hospital 3,Gradient boosting,0.9347069444444445,0.8691666666666666
+raw + std,colour,unseen hospital,hospital 4,LDA,0.7285638888888889,0.65875
+raw + std,colour,unseen hospital,hospital 4,Logistic (ridge),0.8287104166666667,0.7833333333333333
+raw + std,colour,unseen hospital,hospital 4,RBF SVM,0.9152618055555555,0.8345833333333333
+raw + std,colour,unseen hospital,hospital 4,Random forest,0.9113986111111111,0.8170833333333334
+raw + std,colour,unseen hospital,hospital 4,Gradient boosting,0.9055663194444444,0.8058333333333333
+raw + std,resnet,random,fold 0,LDA,0.9666855001784228,0.9026281775096942
+raw + std,resnet,random,fold 0,Logistic (ridge),0.9657584453431665,0.9034898750538561
+raw + std,resnet,random,fold 0,RBF SVM,0.9743145592958249,0.9202929771650151
+raw + std,resnet,random,fold 0,Random forest,0.9661208665397882,0.9060749676863421
+raw + std,resnet,random,fold 0,Gradient boosting,0.9685804983941952,0.9112451529513141
+raw + std,resnet,random,fold 1,LDA,0.9738504361256999,0.9351279788172993
+raw + std,resnet,random,fold 1,Logistic (ridge),0.9738652876147179,0.9386584289496911
+raw + std,resnet,random,fold 1,RBF SVM,0.9807618501203362,0.9386584289496911
+raw + std,resnet,random,fold 1,Random forest,0.9735283933112019,0.9276257722859664
+raw + std,resnet,random,fold 1,Gradient boosting,0.9781542413116835,0.9355692850838482
+raw + std,resnet,random,fold 2,LDA,0.9648589245694585,0.9002976190476191
+raw + std,resnet,random,fold 2,Logistic (ridge),0.9676759476511055,0.9051339285714286
+raw + std,resnet,random,fold 2,RBF SVM,0.9671105494662497,0.9103422619047619
+raw + std,resnet,random,fold 2,Random forest,0.9628924907257531,0.8932291666666666
+raw + std,resnet,random,fold 2,Gradient boosting,0.9696324136521788,0.9017857142857143
+raw + std,resnet,random,fold 3,LDA,0.9488589250364173,0.8596214511041009
+raw + std,resnet,random,fold 3,Logistic (ridge),0.9563272700108318,0.8840694006309149
+raw + std,resnet,random,fold 3,RBF SVM,0.9658468108417685,0.8958990536277602
+raw + std,resnet,random,fold 3,Random forest,0.9510221740808527,0.8793375394321766
+raw + std,resnet,random,fold 3,Gradient boosting,0.9587115128425404,0.8856466876971609
+raw + std,resnet,random,fold 4,LDA,0.9703569818503615,0.9269072635906807
+raw + std,resnet,random,fold 4,Logistic (ridge),0.9668063648962282,0.9218821379625399
+raw + std,resnet,random,fold 4,RBF SVM,0.9717136130637324,0.9136592051164916
+raw + std,resnet,random,fold 4,Random forest,0.9593816266216962,0.9049794426678849
+raw + std,resnet,random,fold 4,Gradient boosting,0.9675134828271359,0.910918227501142
+raw + std,resnet,unseen hospital,hospital 0,LDA,0.9721798611111111,0.9066666666666666
+raw + std,resnet,unseen hospital,hospital 0,Logistic (ridge),0.973382638888889,0.9158333333333334
+raw + std,resnet,unseen hospital,hospital 0,RBF SVM,0.9720180555555555,0.9141666666666667
+raw + std,resnet,unseen hospital,hospital 0,Random forest,0.9672784722222223,0.9016666666666666
+raw + std,resnet,unseen hospital,hospital 0,Gradient boosting,0.969936111111111,0.9166666666666666
+raw + std,resnet,unseen hospital,hospital 1,LDA,0.9172361111111111,0.8358333333333333
+raw + std,resnet,unseen hospital,hospital 1,Logistic (ridge),0.9233312499999999,0.8529166666666667
+raw + std,resnet,unseen hospital,hospital 1,RBF SVM,0.9393131944444444,0.8666666666666667
+raw + std,resnet,unseen hospital,hospital 1,Random forest,0.9237670138888889,0.8425
+raw + std,resnet,unseen hospital,hospital 1,Gradient boosting,0.9311645833333333,0.8516666666666667
+raw + std,resnet,unseen hospital,hospital 2,LDA,0.9631958333333334,0.9129166666666667
+raw + std,resnet,unseen hospital,hospital 2,Logistic (ridge),0.9597340277777777,0.9045833333333333
+raw + std,resnet,unseen hospital,hospital 2,RBF SVM,0.9639548611111111,0.8970833333333333
+raw + std,resnet,unseen hospital,hospital 2,Random forest,0.9608128472222222,0.90125
+raw + std,resnet,unseen hospital,hospital 2,Gradient boosting,0.9634631944444444,0.8983333333333333
+raw + std,resnet,unseen hospital,hospital 3,LDA,0.9692097222222223,0.91375
+raw + std,resnet,unseen hospital,hospital 3,Logistic (ridge),0.966061111111111,0.9220833333333334
+raw + std,resnet,unseen hospital,hospital 3,RBF SVM,0.9788131944444446,0.9291666666666667
+raw + std,resnet,unseen hospital,hospital 3,Random forest,0.97104375,0.9133333333333333
+raw + std,resnet,unseen hospital,hospital 3,Gradient boosting,0.9741180555555555,0.9225
+raw + std,resnet,unseen hospital,hospital 4,LDA,0.9708340277777777,0.9208333333333333
+raw + std,resnet,unseen hospital,hospital 4,Logistic (ridge),0.9668097222222223,0.9054166666666666
+raw + std,resnet,unseen hospital,hospital 4,RBF SVM,0.9713423611111112,0.90125
+raw + std,resnet,unseen hospital,hospital 4,Random forest,0.9641006944444445,0.8966666666666666
+raw + std,resnet,unseen hospital,hospital 4,Gradient boosting,0.9592152777777777,0.88625
+raw + std,phikon,random,fold 0,LDA,0.9944458486975138,0.957776820336062
+raw + std,phikon,random,fold 0,Logistic (ridge),0.9933292196978709,0.959069366652305
+raw + std,phikon,random,fold 0,RBF SVM,0.9879720768407281,0.9556225764756571
+raw + std,phikon,random,fold 0,Random forest,0.9885110622100632,0.9237397673416631
+raw + std,phikon,random,fold 0,Gradient boosting,0.9870992922564531,0.935803532959931
+raw + std,phikon,random,fold 1,LDA,0.9991307970637824,0.9942630185348632
+raw + std,phikon,random,fold 1,Logistic (ridge),0.9990878059113616,0.9929390997352162
+raw + std,phikon,random,fold 1,RBF SVM,0.9974838450974064,0.9933804060017652
+raw + std,phikon,random,fold 1,Random forest,0.9974670394650963,0.9876434245366285
+raw + std,phikon,random,fold 1,Gradient boosting,0.9988853566663254,0.9907325684024714
+raw + std,phikon,random,fold 2,LDA,0.9957775111072225,0.9627976190476191
+raw + std,phikon,random,fold 2,Logistic (ridge),0.9966530199517445,0.9694940476190477
+raw + std,phikon,random,fold 2,RBF SVM,0.9950182937600752,0.96875
+raw + std,phikon,random,fold 2,Random forest,0.9940882386655937,0.9575892857142857
+raw + std,phikon,random,fold 2,Gradient boosting,0.9947247961714625,0.9706101190476191
+raw + std,phikon,random,fold 3,LDA,0.9929605697282089,0.9660883280757098
+raw + std,phikon,random,fold 3,Logistic (ridge),0.9927632316139394,0.9700315457413249
+raw + std,phikon,random,fold 3,RBF SVM,0.9909934137626216,0.9664826498422713
+raw + std,phikon,random,fold 3,Random forest,0.9844716069672181,0.9361198738170347
+raw + std,phikon,random,fold 3,Gradient boosting,0.9905271479973605,0.9601735015772871
+raw + std,phikon,random,fold 4,LDA,0.9964568966956637,0.9826404751027866
+raw + std,phikon,random,fold 4,Logistic (ridge),0.9961646992035531,0.9844677935130196
+raw + std,phikon,random,fold 4,RBF SVM,0.9959192533101802,0.9808131566925536
+raw + std,phikon,random,fold 4,Random forest,0.9972867375732581,0.9739607126541799
+raw + std,phikon,random,fold 4,Gradient boosting,0.997047970479705,0.9780721790772042
+raw + std,phikon,unseen hospital,hospital 0,LDA,0.9958736111111111,0.97625
+raw + std,phikon,unseen hospital,hospital 0,Logistic (ridge),0.9950041666666667,0.9758333333333333
+raw + std,phikon,unseen hospital,hospital 0,RBF SVM,0.9937736111111111,0.9770833333333333
+raw + std,phikon,unseen hospital,hospital 0,Random forest,0.9891364583333334,0.95875
+raw + std,phikon,unseen hospital,hospital 0,Gradient boosting,0.9916159722222222,0.9625
+raw + std,phikon,unseen hospital,hospital 1,LDA,0.9912451388888889,0.9645833333333333
+raw + std,phikon,unseen hospital,hospital 1,Logistic (ridge),0.9913777777777778,0.96
+raw + std,phikon,unseen hospital,hospital 1,RBF SVM,0.99086875,0.9604166666666667
+raw + std,phikon,unseen hospital,hospital 1,Random forest,0.9714145833333333,0.9229166666666667
+raw + std,phikon,unseen hospital,hospital 1,Gradient boosting,0.9861875,0.9479166666666666
+raw + std,phikon,unseen hospital,hospital 2,LDA,0.9917805555555556,0.9708333333333333
+raw + std,phikon,unseen hospital,hospital 2,Logistic (ridge),0.9929986111111111,0.9720833333333333
+raw + std,phikon,unseen hospital,hospital 2,RBF SVM,0.9921638888888888,0.9720833333333333
+raw + std,phikon,unseen hospital,hospital 2,Random forest,0.9907854166666665,0.9525
+raw + std,phikon,unseen hospital,hospital 2,Gradient boosting,0.9909881944444445,0.9683333333333334
+raw + std,phikon,unseen hospital,hospital 3,LDA,0.9963833333333334,0.9791666666666666
+raw + std,phikon,unseen hospital,hospital 3,Logistic (ridge),0.9965722222222222,0.9829166666666667
+raw + std,phikon,unseen hospital,hospital 3,RBF SVM,0.9936708333333333,0.9816666666666667
+raw + std,phikon,unseen hospital,hospital 3,Random forest,0.9940805555555556,0.9779166666666667
+raw + std,phikon,unseen hospital,hospital 3,Gradient boosting,0.9948472222222222,0.98125
+raw + std,phikon,unseen hospital,hospital 4,LDA,0.9887541666666666,0.9433333333333334
+raw + std,phikon,unseen hospital,hospital 4,Logistic (ridge),0.9893736111111111,0.9495833333333333
+raw + std,phikon,unseen hospital,hospital 4,RBF SVM,0.9932326388888889,0.9583333333333334
+raw + std,phikon,unseen hospital,hospital 4,Random forest,0.991682638888889,0.9466666666666667
+raw + std,phikon,unseen hospital,hospital 4,Gradient boosting,0.9930125,0.9604166666666667
+nmf + std,colour,random,fold 0,LDA,0.6698264838824789,0.5480396380870315
+nmf + std,colour,random,fold 0,Logistic (ridge),0.7374323480432973,0.5825075398535114
+nmf + std,colour,random,fold 0,RBF SVM,0.8982982930890923,0.8336923739767341
+nmf + std,colour,random,fold 0,Random forest,0.9113521470203402,0.8069797501077122
+nmf + std,colour,random,fold 0,Gradient boosting,0.9030428511954324,0.8151658767772512
+nmf + std,colour,random,fold 1,LDA,0.8747120569859451,0.79567519858782
+nmf + std,colour,random,fold 1,Logistic (ridge),0.8703801121365587,0.8027360988526037
+nmf + std,colour,random,fold 1,RBF SVM,0.891516125981273,0.8102383053839365
+nmf + std,colour,random,fold 1,Random forest,0.9278768702128375,0.8570167696381289
+nmf + std,colour,random,fold 1,Gradient boosting,0.9214739243027421,0.850397175639894
+nmf + std,colour,random,fold 2,LDA,0.9073688384196095,0.8240327380952381
+nmf + std,colour,random,fold 2,Logistic (ridge),0.9038856311887151,0.8188244047619048
+nmf + std,colour,random,fold 2,RBF SVM,0.9550804709473383,0.8928571428571429
+nmf + std,colour,random,fold 2,Random forest,0.9377635594501517,0.8604910714285714
+nmf + std,colour,random,fold 2,Gradient boosting,0.9495195222966796,0.8787202380952381
+nmf + std,colour,random,fold 3,LDA,0.8605989865411672,0.7239747634069401
+nmf + std,colour,random,fold 3,Logistic (ridge),0.8624080230082545,0.736198738170347
+nmf + std,colour,random,fold 3,RBF SVM,0.8950740173557937,0.7823343848580442
+nmf + std,colour,random,fold 3,Random forest,0.9054460961914367,0.8229495268138801
+nmf + std,colour,random,fold 3,Gradient boosting,0.9110188747369863,0.8351735015772871
+nmf + std,colour,random,fold 4,LDA,0.8618131271810456,0.8031064412973961
+nmf + std,colour,random,fold 4,Logistic (ridge),0.8510878095206292,0.7857469164001827
+nmf + std,colour,random,fold 4,RBF SVM,0.9061636973835802,0.8446779351301964
+nmf + std,colour,random,fold 4,Random forest,0.9073980230752533,0.8264047510278666
+nmf + std,colour,random,fold 4,Gradient boosting,0.9212093636773472,0.8501598903608953
+nmf + std,colour,unseen hospital,hospital 0,LDA,0.8805493055555556,0.7916666666666666
+nmf + std,colour,unseen hospital,hospital 0,Logistic (ridge),0.8328069444444444,0.7541666666666667
+nmf + std,colour,unseen hospital,hospital 0,RBF SVM,0.91291875,0.8245833333333333
+nmf + std,colour,unseen hospital,hospital 0,Random forest,0.9206913194444446,0.8629166666666667
+nmf + std,colour,unseen hospital,hospital 0,Gradient boosting,0.9299847222222223,0.8579166666666667
+nmf + std,colour,unseen hospital,hospital 1,LDA,0.74400625,0.6304166666666666
+nmf + std,colour,unseen hospital,hospital 1,Logistic (ridge),0.7373388888888889,0.6520833333333333
+nmf + std,colour,unseen hospital,hospital 1,RBF SVM,0.6312201388888888,0.5925
+nmf + std,colour,unseen hospital,hospital 1,Random forest,0.6483541666666666,0.5983333333333334
+nmf + std,colour,unseen hospital,hospital 1,Gradient boosting,0.6463496527777778,0.6225
+nmf + std,colour,unseen hospital,hospital 2,LDA,0.8367222222222224,0.7708333333333334
+nmf + std,colour,unseen hospital,hospital 2,Logistic (ridge),0.7536833333333333,0.7025
+nmf + std,colour,unseen hospital,hospital 2,RBF SVM,0.9062229166666665,0.8108333333333333
+nmf + std,colour,unseen hospital,hospital 2,Random forest,0.9166704861111111,0.8233333333333334
+nmf + std,colour,unseen hospital,hospital 2,Gradient boosting,0.9001145833333333,0.8033333333333333
+nmf + std,colour,unseen hospital,hospital 3,LDA,0.9242868055555555,0.8558333333333333
+nmf + std,colour,unseen hospital,hospital 3,Logistic (ridge),0.9207576388888888,0.8729166666666667
+nmf + std,colour,unseen hospital,hospital 3,RBF SVM,0.9511354166666668,0.88375
+nmf + std,colour,unseen hospital,hospital 3,Random forest,0.9473347222222223,0.88125
+nmf + std,colour,unseen hospital,hospital 3,Gradient boosting,0.9447152777777779,0.8779166666666667
+nmf + std,colour,unseen hospital,hospital 4,LDA,0.6308374999999999,0.565
+nmf + std,colour,unseen hospital,hospital 4,Logistic (ridge),0.6575611111111113,0.5858333333333333
+nmf + std,colour,unseen hospital,hospital 4,RBF SVM,0.8763868055555555,0.8445833333333334
+nmf + std,colour,unseen hospital,hospital 4,Random forest,0.8925940972222223,0.8279166666666666
+nmf + std,colour,unseen hospital,hospital 4,Gradient boosting,0.886967361111111,0.81875
+nmf + std,resnet,random,fold 0,LDA,0.9472455989056737,0.8651443343386471
+nmf + std,resnet,random,fold 0,Logistic (ridge),0.9475860889734744,0.8767772511848341
+nmf + std,resnet,random,fold 0,RBF SVM,0.9579033840846912,0.8944420508401552
+nmf + std,resnet,random,fold 0,Random forest,0.9484202152967764,0.8750538560965101
+nmf + std,resnet,random,fold 0,Gradient boosting,0.9433448316878791,0.8535114174924602
+nmf + std,resnet,random,fold 1,LDA,0.969541159338499,0.9165931156222419
+nmf + std,resnet,random,fold 1,Logistic (ridge),0.9706823790209429,0.9232127096204766
+nmf + std,resnet,random,fold 1,RBF SVM,0.9811307923738387,0.9399823477493381
+nmf + std,resnet,random,fold 1,Random forest,0.9722226347635838,0.9086496028243601
+nmf + std,resnet,random,fold 1,Gradient boosting,0.97729363660595,0.9276257722859664
+nmf + std,resnet,random,fold 2,LDA,0.9426533400302469,0.8627232142857143
+nmf + std,resnet,random,fold 2,Logistic (ridge),0.948669486827773,0.8723958333333334
+nmf + std,resnet,random,fold 2,RBF SVM,0.9544524968615141,0.8876488095238095
+nmf + std,resnet,random,fold 2,Random forest,0.9474769452106454,0.8768601190476191
+nmf + std,resnet,random,fold 2,Gradient boosting,0.9609952780114376,0.8913690476190477
+nmf + std,resnet,random,fold 3,LDA,0.9376336856783576,0.8533123028391167
+nmf + std,resnet,random,fold 3,Logistic (ridge),0.9447515531816881,0.8675078864353313
+nmf + std,resnet,random,fold 3,RBF SVM,0.9469951070107946,0.8706624605678234
+nmf + std,resnet,random,fold 3,Random forest,0.9431407886054358,0.8722397476340694
+nmf + std,resnet,random,fold 3,Gradient boosting,0.9451711301186518,0.8714511041009464
+nmf + std,resnet,random,fold 4,LDA,0.9635988712828304,0.9104613978985838
+nmf + std,resnet,random,fold 4,Logistic (ridge),0.9608330133075087,0.9113750571037004
+nmf + std,resnet,random,fold 4,RBF SVM,0.9649588418961113,0.9063499314755596
+nmf + std,resnet,random,fold 4,Random forest,0.9493759496418492,0.8967565098218364
+nmf + std,resnet,random,fold 4,Gradient boosting,0.9562062747324305,0.9022384650525354
+nmf + std,resnet,unseen hospital,hospital 0,LDA,0.9552618055555555,0.8858333333333334
+nmf + std,resnet,unseen hospital,hospital 0,Logistic (ridge),0.9559277777777777,0.8904166666666666
+nmf + std,resnet,unseen hospital,hospital 0,RBF SVM,0.9584194444444444,0.9
+nmf + std,resnet,unseen hospital,hospital 0,Random forest,0.9511826388888888,0.88625
+nmf + std,resnet,unseen hospital,hospital 0,Gradient boosting,0.9554972222222222,0.8879166666666667
+nmf + std,resnet,unseen hospital,hospital 1,LDA,0.8984305555555556,0.8154166666666667
+nmf + std,resnet,unseen hospital,hospital 1,Logistic (ridge),0.904536111111111,0.8258333333333333
+nmf + std,resnet,unseen hospital,hospital 1,RBF SVM,0.9135375000000001,0.8354166666666667
+nmf + std,resnet,unseen hospital,hospital 1,Random forest,0.9127427083333335,0.8370833333333333
+nmf + std,resnet,unseen hospital,hospital 1,Gradient boosting,0.906070138888889,0.8275
+nmf + std,resnet,unseen hospital,hospital 2,LDA,0.9529958333333332,0.8783333333333333
+nmf + std,resnet,unseen hospital,hospital 2,Logistic (ridge),0.9505333333333333,0.87875
+nmf + std,resnet,unseen hospital,hospital 2,RBF SVM,0.9501284722222224,0.88125
+nmf + std,resnet,unseen hospital,hospital 2,Random forest,0.9305940972222222,0.8716666666666667
+nmf + std,resnet,unseen hospital,hospital 2,Gradient boosting,0.942817361111111,0.87375
+nmf + std,resnet,unseen hospital,hospital 3,LDA,0.9527631944444445,0.88125
+nmf + std,resnet,unseen hospital,hospital 3,Logistic (ridge),0.9538034722222223,0.89
+nmf + std,resnet,unseen hospital,hospital 3,RBF SVM,0.9729298611111111,0.9133333333333333
+nmf + std,resnet,unseen hospital,hospital 3,Random forest,0.9577180555555556,0.89125
+nmf + std,resnet,unseen hospital,hospital 3,Gradient boosting,0.9636756944444443,0.9120833333333334
+nmf + std,resnet,unseen hospital,hospital 4,LDA,0.9618291666666666,0.9091666666666667
+nmf + std,resnet,unseen hospital,hospital 4,Logistic (ridge),0.9595770833333332,0.9041666666666667
+nmf + std,resnet,unseen hospital,hospital 4,RBF SVM,0.9552673611111111,0.8904166666666666
+nmf + std,resnet,unseen hospital,hospital 4,Random forest,0.9637135416666667,0.91375
+nmf + std,resnet,unseen hospital,hospital 4,Gradient boosting,0.9478541666666667,0.8725
+nmf + std,phikon,random,fold 0,LDA,0.9917970143927679,0.951744937526928
+nmf + std,phikon,random,fold 0,Logistic (ridge),0.9918445937908885,0.959931064196467
+nmf + std,phikon,random,fold 0,RBF SVM,0.98696696205543,0.9543300301594141
+nmf + std,phikon,random,fold 0,Random forest,0.9921664981562983,0.9543300301594141
+nmf + std,phikon,random,fold 0,Gradient boosting,0.9880151956702746,0.944420508401551
+nmf + std,phikon,random,fold 1,LDA,0.9977957263667864,0.9863195057369815
+nmf + std,phikon,random,fold 1,Logistic (ridge),0.9974369456584017,0.9832303618711385
+nmf + std,phikon,random,fold 1,RBF SVM,0.9978778003850445,0.9858781994704324
+nmf + std,phikon,random,fold 1,Random forest,0.9962206868735505,0.9757281553398058
+nmf + std,phikon,random,fold 1,Gradient boosting,0.9968804056488811,0.9801412180052956
+nmf + std,phikon,random,fold 2,LDA,0.9919642575313974,0.9449404761904762
+nmf + std,phikon,random,fold 2,Logistic (ridge),0.9942945176311754,0.9575892857142857
+nmf + std,phikon,random,fold 2,RBF SVM,0.9942258502708207,0.9587053571428571
+nmf + std,phikon,random,fold 2,Random forest,0.9900172056039211,0.921875
+nmf + std,phikon,random,fold 2,Gradient boosting,0.9909796561869568,0.9501488095238095
+nmf + std,phikon,random,fold 3,LDA,0.9895734508646771,0.9522870662460567
+nmf + std,phikon,random,fold 3,Logistic (ridge),0.9903839689239158,0.9609621451104101
+nmf + std,phikon,random,fold 3,RBF SVM,0.9897172524558323,0.9593848580441641
+nmf + std,phikon,random,fold 3,Random forest,0.9712020194474533,0.8998422712933754
+nmf + std,phikon,random,fold 3,Gradient boosting,0.9848964753047225,0.9349369085173501
+nmf + std,phikon,random,fold 4,LDA,0.9933287138301247,0.9712197350388305
+nmf + std,phikon,random,fold 4,Logistic (ridge),0.9925998897998031,0.972133394243947
+nmf + std,phikon,random,fold 4,RBF SVM,0.9937661752183133,0.9744175422567383
+nmf + std,phikon,random,fold 4,Random forest,0.9894387303601543,0.9620831429876656
+nmf + std,phikon,random,fold 4,Gradient boosting,0.9918159656709689,0.9689355870260393
+nmf + std,phikon,unseen hospital,hospital 0,LDA,0.9960451388888888,0.96875
+nmf + std,phikon,unseen hospital,hospital 0,Logistic (ridge),0.9953715277777777,0.97
+nmf + std,phikon,unseen hospital,hospital 0,RBF SVM,0.9953868055555556,0.9729166666666667
+nmf + std,phikon,unseen hospital,hospital 0,Random forest,0.9891972222222223,0.9458333333333333
+nmf + std,phikon,unseen hospital,hospital 0,Gradient boosting,0.9909319444444444,0.9616666666666667
+nmf + std,phikon,unseen hospital,hospital 1,LDA,0.974,0.9258333333333333
+nmf + std,phikon,unseen hospital,hospital 1,Logistic (ridge),0.9762819444444444,0.93125
+nmf + std,phikon,unseen hospital,hospital 1,RBF SVM,0.9780597222222223,0.9404166666666667
+nmf + std,phikon,unseen hospital,hospital 1,Random forest,0.9543934027777777,0.8645833333333334
+nmf + std,phikon,unseen hospital,hospital 1,Gradient boosting,0.9729847222222222,0.9225
+nmf + std,phikon,unseen hospital,hospital 2,LDA,0.9947451388888889,0.97125
+nmf + std,phikon,unseen hospital,hospital 2,Logistic (ridge),0.9933215277777777,0.9683333333333334
+nmf + std,phikon,unseen hospital,hospital 2,RBF SVM,0.9901173611111113,0.9683333333333334
+nmf + std,phikon,unseen hospital,hospital 2,Random forest,0.9909368055555555,0.9495833333333333
+nmf + std,phikon,unseen hospital,hospital 2,Gradient boosting,0.9900937500000001,0.9608333333333333
+nmf + std,phikon,unseen hospital,hospital 3,LDA,0.9943590277777777,0.9683333333333334
+nmf + std,phikon,unseen hospital,hospital 3,Logistic (ridge),0.9950569444444445,0.9741666666666666
+nmf + std,phikon,unseen hospital,hospital 3,RBF SVM,0.9946729166666667,0.975
+nmf + std,phikon,unseen hospital,hospital 3,Random forest,0.9933388888888889,0.96125
+nmf + std,phikon,unseen hospital,hospital 3,Gradient boosting,0.9955409722222222,0.9758333333333333
+nmf + std,phikon,unseen hospital,hospital 4,LDA,0.9863451388888889,0.9445833333333333
+nmf + std,phikon,unseen hospital,hospital 4,Logistic (ridge),0.9915513888888889,0.95125
+nmf + std,phikon,unseen hospital,hospital 4,RBF SVM,0.9937423611111111,0.9716666666666667
+nmf + std,phikon,unseen hospital,hospital 4,Random forest,0.992361111111111,0.9591666666666666
+nmf + std,phikon,unseen hospital,hospital 4,Gradient boosting,0.9904451388888889,0.9583333333333334

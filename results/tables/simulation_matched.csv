@@ -1,0 +1,7 @@
+budget,best unweighted,error unweighted,best weighted,error weighted,runs where weighted wins
+20,Sparse NMF (a = 1.0),8.637736852740288,"Weighted sparse NMF, mean-1 weights (a = 0.3)",7.760749690634279,5
+50,Sparse NMF (a = 1.0),5.052527582944386,"Weighted sparse NMF, mean-1 weights (a = 0.3)",3.5004856401474562,10
+200,Sparse NMF (a = 0.1),2.8325469479636185,"Weighted sparse NMF, mean-1 weights (a = 0.1)",2.326325310559466,10
+1000,Sparse NMF (a = 0.03),1.1790818928703746,"Weighted sparse NMF, mean-1 weights (a = 0.03)",0.8508233523099026,8
+5000,Sparse NMF (a = 0.03),1.4349296750991507,"Weighted sparse NMF, mean-1 weights (a = 0.03)",0.602072715438848,9
+no noise,Sparse NMF (a = 0.03),1.5308129804563575,"Weighted sparse NMF, mean-1 weights (a = 0.03)",0.8473795118621992,9

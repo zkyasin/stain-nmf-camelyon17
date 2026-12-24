@@ -1,0 +1,9 @@
+estimator,border slides (%),border H (slides),border E (slides),"split-half (deg, median)","restarts (deg, median)","to textbook (deg, median)",within hospital (deg),between hospitals (deg)
+Macenko (PCA),0.0,0,0,1.65,,17.76,5.95,11.72
+Frobenius NMF,0.0,0,0,2.43,8.66,18.47,6.5,12.12
+"Weighted sparse NMF, l1 = 0.1",46.0,15,8,1.25,2.46,21.33,14.04,23.98
+"Weighted sparse NMF, l1 = 0.03",2.0,0,1,1.14,7.53,17.9,6.29,11.02
+"Weighted sparse NMF, l1 = 0.01",0.0,0,0,1.07,7.18,18.67,5.04,10.21
+"Weighted sparse NMF, rank 3",28.0,0,14,1.79,15.81,19.87,16.0,21.86
+Weighted NMF from Macenko,0.0,0,0,1.05,,17.97,5.11,11.58
+"Weighted sparse NMF, l1 = 0.01, from Macenko",0.0,0,0,1.19,,18.18,5.63,11.32

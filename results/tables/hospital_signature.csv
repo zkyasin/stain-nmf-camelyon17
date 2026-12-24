@@ -1,0 +1,10 @@
+images,representation,hospital accuracy (LDA),NMI k-means vs hospital,NMI k-means vs tumour,NMI GMM vs hospital,NMI GMM vs tumour
+raw,colour,0.839,0.156,0.156,0.148,0.149
+raw,resnet,0.644,0.053,0.217,0.064,0.091
+raw,phikon,0.967,0.737,0.14,0.605,0.18
+nmf,colour,0.581,0.043,0.178,0.064,0.17
+nmf,resnet,0.518,0.047,0.176,0.036,0.131
+nmf,phikon,0.874,0.222,0.379,0.237,0.312
+macenko,colour,0.492,0.087,0.195,0.084,0.21
+macenko,resnet,0.557,0.047,0.149,0.037,0.109
+macenko,phikon,0.787,0.384,0.146,0.371,0.12

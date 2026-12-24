@@ -1,0 +1,8 @@
+# Data and models are downloaded by the scripts (too large for git).
+data/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+# The report is submitted separately.
+report/

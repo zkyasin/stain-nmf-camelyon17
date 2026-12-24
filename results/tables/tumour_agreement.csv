@@ -1,0 +1,13 @@
+representation,condition,AUC better (of 25),accuracy better (of 25)
+colour,macenko,18,19
+colour,nmf,17,14
+colour,nmf + std,13,13
+colour,raw + std,18,18
+phikon,macenko,5,8
+phikon,nmf,8,9
+phikon,nmf + std,7,14
+phikon,raw + std,6,23
+resnet,macenko,2,2
+resnet,nmf,2,2
+resnet,nmf + std,3,4
+resnet,raw + std,12,18
